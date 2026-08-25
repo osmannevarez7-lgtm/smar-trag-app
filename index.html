@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartTag App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <div>
+            <h1>SmartTag</h1>
+            <p>Mis dispositivos</p>
+        </div>
+
+        <div class="perfil">
+            👤
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="bienvenida">
+
+            <h2>Hola, Osman</h2>
+
+            <p>
+                Administra tus objetos inteligentes desde aquí.
+            </p>
+
+        </section>
+
+
+        <section class="dispositivos">
+
+            <h2>Mis SmartTags</h2>
+
+
+            <!-- MOCHILA -->
+
+            <div class="dispositivo">
+
+                <div class="dispositivo-header">
+
+                    <div class="icono">
+                        🎒
+                    </div>
+
+                    <div class="info">
+
+                        <h3>Mochila</h3>
+
+                        <span class="conectado">
+                            ● Conectada
+                        </span>
+
+                    </div>
+
+                    <div class="bateria">
+                        🔋 87%
+                    </div>
+
+                </div>
+
+
+                <div class="datos">
+
+                    <div>
+                        <span>Distancia</span>
+                        <strong>2 m</strong>
+                    </div>
+
+                    <div>
+                        <span>Estado</span>
+                        <strong>🟢 Cerca</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="botones">
+
+                    <button onclick="ubicacion('Mochila')">
+                        📍 Ubicación
+                    </button>
+
+                    <button onclick="sonar('Mochila')">
+                        🔔 Hacer sonar
+                    </button>
+
+                </div>
+
+
+                <button
+                    class="perdido"
+                    onclick="modoPerdido('Mochila')">
+
+                    ⚠️ Activar modo perdido
+
+                </button>
+
+            </div>
+
+
+
+            <!-- LLAVES -->
+
+            <div class="dispositivo">
+
+                <div class="dispositivo-header">
+
+                    <div class="icono">
+                        🔑
+                    </div>
+
+                    <div class="info">
+
+                        <h3>Llaves</h3>
+
+                        <span class="conectado">
+                            ● Conectada
+                        </span>
+
+                    </div>
+
+                    <div class="bateria">
+                        🔋 64%
+                    </div>
+
+                </div>
+
+
+                <div class="datos">
+
+                    <div>
+                        <span>Distancia</span>
+                        <strong>8 m</strong>
+                    </div>
+
+                    <div>
+                        <span>Estado</span>
+                        <strong>🟢 Cerca</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="botones">
+
+                    <button onclick="ubicacion('Llaves')">
+                        📍 Ubicación
+                    </button>
+
+                    <button onclick="sonar('Llaves')">
+                        🔔 Hacer sonar
+                    </button>
+
+                </div>
+
+
+                <button
+                    class="perdido"
+                    onclick="modoPerdido('Llaves')">
+
+                    ⚠️ Activar modo perdido
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- PANEL DE RESULTADOS -->
+
+        <section id="resultado" class="resultado">
+
+            <div id="resultadoIcono">
+                📡
+            </div>
+
+            <h2 id="resultadoTitulo">
+                SmartTag
+            </h2>
+
+            <p id="resultadoTexto">
+                Selecciona una opción para comenzar.
+            </p>
+
+            <button onclick="cerrarResultado()">
+                Cerrar
+            </button>
+
+        </section>
+
+
+
+        <!-- FUNCIONES -->
+
+        <section class="funciones">
+
+            <h2>Funciones</h2>
+
+
+            <div class="funcion">
+
+                <div>
+                    <strong>🔔 Alertas de separación</strong>
+
+                    <p>
+                        Recibe una alerta cuando te alejes demasiado
+                        de tu objeto.
+                    </p>
+                </div>
+
+                <span class="activo">
+                    ACTIVADO
+                </span>
+
+            </div>
+
+
+            <div class="funcion">
+
+                <div>
+                    <strong>📍 Última ubicación</strong>
+
+                    <p>
+                        Guarda la última ubicación conocida del SmartTag.
+                    </p>
+                </div>
+
+                <span class="activo">
+                    ACTIVADO
+                </span>
+
+            </div>
+
+
+            <div class="funcion">
+
+                <div>
+                    <strong>🔳 Código QR</strong>
+
+                    <p>
+                        Permite identificar al propietario del objeto.
+                    </p>
+                </div>
+
+                <span class="activo">
+                    ACTIVADO
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- INFORMACIÓN -->
+
+        <section class="informacion">
+
+            <h2>Acerca de SmartTag</h2>
+
+            <p>
+                SmartTag es una etiqueta inteligente diseñada para
+                ayudar a localizar objetos personales y reducir
+                pérdidas mediante Bluetooth, alertas y código QR.
+            </p>
+
+            <div class="version">
+                SmartTag App · Versión prototipo 1.0
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            SmartTag © 2026
+        </p>
+
+        <p>
+            Prototipo académico
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
