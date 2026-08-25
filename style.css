@@ -1,0 +1,399 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f5f9;
+    color: #1f2937;
+    line-height: 1.5;
+}
+
+
+/* BARRA SUPERIOR */
+
+.topbar {
+    background: #2563eb;
+    color: white;
+
+    padding: 22px 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar h1 {
+    font-size: 27px;
+}
+
+.topbar p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.perfil {
+    width: 42px;
+    height: 42px;
+
+    background: white;
+    color: #2563eb;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;
+}
+
+
+/* CONTENIDO */
+
+main {
+    max-width: 700px;
+    margin: auto;
+    padding: 20px;
+}
+
+
+/* BIENVENIDA */
+
+.bienvenida {
+    margin-bottom: 25px;
+}
+
+.bienvenida h2 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.bienvenida p {
+    color: #64748b;
+}
+
+
+/* TITULOS */
+
+.dispositivos h2,
+.funciones h2,
+.informacion h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+
+/* DISPOSITIVOS */
+
+.dispositivo {
+    background: white;
+
+    border-radius: 16px;
+
+    padding: 20px;
+
+    margin-bottom: 18px;
+
+    box-shadow:
+        0 4px 15px rgba(0,0,0,0.07);
+}
+
+
+/* CABECERA */
+
+.dispositivo-header {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+.icono {
+    width: 52px;
+    height: 52px;
+
+    background: #eff6ff;
+
+    border-radius: 13px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 27px;
+}
+
+.info {
+    flex: 1;
+}
+
+.info h3 {
+    font-size: 18px;
+}
+
+.conectado {
+    color: #16a34a;
+    font-size: 13px;
+}
+
+.bateria {
+    font-size: 13px;
+    color: #64748b;
+}
+
+
+/* DATOS */
+
+.datos {
+    display: flex;
+
+    background: #f8fafc;
+
+    border-radius: 10px;
+
+    padding: 14px;
+
+    margin-bottom: 15px;
+}
+
+.datos div {
+    width: 50%;
+}
+
+.datos span {
+    display: block;
+
+    color: #64748b;
+
+    font-size: 12px;
+
+    margin-bottom: 3px;
+}
+
+.datos strong {
+    font-size: 15px;
+}
+
+
+/* BOTONES */
+
+.botones {
+    display: flex;
+    gap: 10px;
+}
+
+.botones button {
+    flex: 1;
+
+    border: none;
+
+    padding: 12px;
+
+    border-radius: 9px;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+.botones button:hover {
+    background: #1d4ed8;
+}
+
+
+/* MODO PERDIDO */
+
+.perdido {
+    width: 100%;
+
+    margin-top: 10px;
+
+    padding: 11px;
+
+    border-radius: 9px;
+
+    border: 1px solid #fecaca;
+
+    background: #fff5f5;
+
+    color: #dc2626;
+
+    cursor: pointer;
+}
+
+
+/* RESULTADO */
+
+.resultado {
+    display: none;
+
+    background: white;
+
+    border-radius: 16px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    margin: 25px 0;
+
+    box-shadow:
+        0 4px 15px rgba(0,0,0,0.08);
+}
+
+.resultado div:first-child {
+    font-size: 40px;
+
+    margin-bottom: 10px;
+}
+
+.resultado h2 {
+    margin-bottom: 8px;
+}
+
+.resultado p {
+    color: #64748b;
+
+    margin-bottom: 20px;
+}
+
+.resultado button {
+    border: none;
+
+    background: #1f2937;
+
+    color: white;
+
+    padding: 10px 25px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+
+/* FUNCIONES */
+
+.funciones {
+    margin-top: 30px;
+}
+
+.funcion {
+    background: white;
+
+    padding: 17px;
+
+    border-radius: 13px;
+
+    margin-bottom: 12px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    align-items: center;
+}
+
+.funcion strong {
+    font-size: 14px;
+}
+
+.funcion p {
+    color: #64748b;
+
+    font-size: 12px;
+
+    margin-top: 3px;
+}
+
+.activo {
+    color: #16a34a;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+
+/* INFORMACIÓN */
+
+.informacion {
+    background: #eaf2ff;
+
+    padding: 20px;
+
+    border-radius: 14px;
+
+    margin-top: 30px;
+}
+
+.informacion p {
+    color: #475569;
+
+    font-size: 14px;
+}
+
+.version {
+    margin-top: 15px;
+
+    font-size: 11px;
+
+    color: #64748b;
+}
+
+
+/* PIE */
+
+footer {
+    background: #1e293b;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+
+    margin-top: 30px;
+
+    font-size: 12px;
+}
+
+footer p:first-child {
+    margin-bottom: 5px;
+}
+
+
+/* CELULAR */
+
+@media (max-width: 500px) {
+
+    main {
+        padding: 15px;
+    }
+
+    .botones {
+        flex-direction: column;
+    }
+
+    .dispositivo-header {
+        align-items: flex-start;
+    }
+
+    .bateria {
+        font-size: 11px;
+    }
+
+}
